@@ -1,0 +1,26 @@
+{
+  "name": "testcafe-insset",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test:html": "testcafe edge tests/insset.test.js --reporter html:reports/report.html",
+    "test:xml": "testcafe edge tests/insset.test.js --reporter xunit:reports/report.xml"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "testcafe": "^3.7.2",
+    "testcafe-reporter-html": "^1.4.6",
+    "testcafe-reporter-xunit": "^2.2.3"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+
+# Test/output artifacts
+coverage/
+reports/
+screenshots/
+download/
+
+# Builds and caches
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Optional: lock files (keep if you want exact deps)
+# package-lock.json
+# yarn.lock

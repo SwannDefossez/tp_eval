@@ -1,0 +1,25 @@
+{
+  "screenshots": {
+    "path": "screenshots",
+    "takeOnFails": true,
+    "pathPattern": "${DATE}_${TIME}/${TEST_INDEX}_${USERAGENT}/${FILE_INDEX}.png"
+  },
+  "videoPath": "screenshots",
+  "videoOptions": {
+    "failedOnly": false,
+    "singleFile": false,
+    "pathPattern": "${DATE}_${TIME}/${TEST_INDEX}_${USERAGENT}.mp4"
+  },
+  "reporter": [
+    { "name": "spec" },
+    { "name": "html", "output": "Rapports/report.html" },
+    { "name": "xunit", "output": "Rapports/report.xml" }
+  ],
+  "color": true,
+  "selectorTimeout": 8000,
+  "assertionTimeout": 5000,
+  "pageLoadTimeout": 8000,
+  "skipJsErrors": false,
+  "skipUncaughtErrors": false,
+  "disablePageCaching": true
+}
